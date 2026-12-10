@@ -30,7 +30,7 @@ This project was vibed into existence with AI assistance, I am not an experience
 
 This tree extends the port to the full mode set: `all`/`luid:` identity
 targeting, NetNTLMv2, kerbtgs ticket minting, triage, in-place machine
-account management, AES key authentication, and a production build profile.
+account management, and AES key authentication.
 
 ## How it works (short version)
 
@@ -97,10 +97,10 @@ MinGW cross-compile (`x86_64-w64-mingw32-gcc`):
 make          # -> build/dumpguard.x64.o
 ```
 
-The prebuilt object in `build/` is the prod build: all debug
-instrumentation (verbose tracing, hexdump helpers, experiment knobs) is
-compiled out. Run `make` yourself and diff the result against the shipped
-object if you want to verify it.
+The prebuilt object in `build/` has all debug instrumentation (verbose
+tracing, hexdump helpers, experiment knobs) compiled out — `make`
+reproduces it exactly. Build it yourself and diff the result against the
+shipped object if you want to verify it.
 
 ## Usage
 
