@@ -76,6 +76,19 @@ rejects non-SYSTEM outright). x64 only.
   identity always follows the beacon's token. See "The CredSSP account"
   below.
 
+## Tested on
+
+Validated end to end (dump, `ntlmv2`, `kerbtgs`, triage, add/removecomputer)
+in a lab environment:
+
+- Windows 11 25H2 workstation, Credential Guard enabled, Microsoft Defender
+  for Endpoint (Plan 2) with MAPS/cloud-delivered protection disabled
+- Windows Server 2025 domain controller / KDC with the Microsoft Defender
+  for Identity (MDI) sensor v3
+
+All modes produced zero out-of-box alerts in this configuration — see the
+OPSEC section below for what that does and does not mean.
+
 ## Building
 
 MinGW cross-compile (`x86_64-w64-mingw32-gcc`):
