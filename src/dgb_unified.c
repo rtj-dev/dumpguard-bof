@@ -1,0 +1,17 @@
+//dgb_unified.c - single compilation unit for bof (so far so good)
+
+#include "beacon.h"
+#include "dgb_buffer.c"
+#include "dgb_api.c"
+#include "dgb_asn1_core.c"
+#include "dgb_tssspasn1.c"
+#include "dgb_spnegoasn1.c"
+#include "dgb_krb5asn1.c"
+#include "dgb_crypto.c"
+#include "dgb_krb_flow.c"
+#include "dgb_ntlm_extract.c"
+#include "dgb_server.c"
+#include "dgb_triage.c"
+#include "dgb_addcomputer.c"
+#include "dgb_kerbtgs.c"
+#include "dumpguard.c"
