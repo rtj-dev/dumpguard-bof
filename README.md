@@ -18,6 +18,8 @@ tested across the full matrix of supported platforms and configurations.
 It is provided as-is, without warranty of any kind (see LICENSE). The
 authors and contributors accept no liability for damage or misuse.
 
+This project was vibed into existence with AI assistance, I am not an experienced BOF developer — but it's been validated end-to-end in a lab environment, so it works; just review and test it yourself before you rely on it.
+
 ## Credit
 
 - Original research and the C# tool: **[@bytewreck](https://x.com/bytewreck)
